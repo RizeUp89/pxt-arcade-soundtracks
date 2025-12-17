@@ -1,0 +1,28 @@
+{
+    "name": "Botanda: Classc",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "Songs": "github:D4ngerKitty/RPGMuisic#f26c7df84609da0be7af7e16d2a64dcd095c1716",
+        "arcade-fancy-text": "github:riknoll/arcade-fancy-text#v0.2.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.63",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
